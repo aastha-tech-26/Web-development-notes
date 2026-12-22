@@ -202,5 +202,123 @@
          </tr>
     </tbody>
  </table>
+
+ <br>
+ <!-- MAKING A REGISTRATION FORM -->
+
+    <form>
+
+        <h1>JOB APPLICATION FORM: SENIOR WEB DEVELOPER</h1>
+           
+         <p>Thank you for your interest in joining our team. Please fill out the application below.</p>
+         
+         <hr>
+
+         <h3>PERSONAL INFORMATION</h3>
+
+         <label for="name">Full Name: </label>
+         <br>
+         <input type="text" name="name" id="name" placeholder="e.g. Arjun">
+         <br><br>
+         <label for="email">Email: </label>
+         <br>
+         <input type="email" name="email" id="email">
+         <br><br>
+         <label for="phone">Phone number: </label>
+         <br>
+         <input type="tel" name="phonenumber" id="phonenumber">
+         <br><br>
+         <label for="url">LinkedIn Profile URL</label>
+         <br>
+         <input type="url" name="url" id="url">
+        <hr>
+
+         <h3>PROFESSIONAL EXPERIENCE</h3>
+
+         <label for="file">Upload Your File (PDF OR DOCX): </label>
+         <br>
+        <input type="file" name="file" id="file">
+        <br><br>
+        <label for="cover letter">Cover Letter: </label>
+        <br>
+        <textarea name="cover letter" id="cover letter" rows="7" cols="25" placeholder="Tell us why you're a great fit for this role..."></textarea>
+        <br><br>
+        <label for="experience">Years of Experience: </label>
+        <br>
+        <input type="text" name="experience" id="experience">
+        <br><br>
+        <label for="start date">Earliest Possible Start Date: </label>
+        <br>
+        <input type="date" name="strat date" id="start date">
+        <hr>
+        
+        <h3>SKILLS AND AVAILABILITY</h3>
+        
+        <label for="skills">Primary Skills (Choose one): </label>
+
+        <br>
+
+        <label for="frontenddev">Fontend development</label>
+        <input type="radio" name="frontenddev" id="frontenddev">
+
+        <br>
+
+         <label for="backenddev">Backend development</label>
+        <input type="radio" name="backenddev" id="backenddev">
+        
+        <br>
+
+         <label for="frontenddev">Fullstack development</label>
+        <input type="radio" name="fullstackdev" id="fullstackdev">
+
+        <br><br>
+
+        <label for="additional skills">Additional Skills (Select all that apply): </label>
+        <br>
+
+        <label for="React">React</label>
+        <input type="checkbox" name="react" id="react">
+        
+        <br>
+
+         <label for="Node js">Node.js</label>
+        <input type="checkbox" name="node js" id="node js">
+        
+        <br>
+
+         <label for="dbms">Database Management</label>
+        <input type="checkbox" name="dbms" id="dbms">
+        
+        <br>
+
+         <label for="cloud">Cloud</label>
+        <input type="checkbox" name="cloud" id="cloud">
+        
+        <br><br>
+
+        <label for="work time">Preferred Work Time: </label>
+        <br>
+
+        <select name="time" id="time">
+            <option value="work time">Select Your work time</option>
+            <option value="full time">Full time</option>
+            <option value="part time">Part time</option>
+            <option value="intern">Intern</option>
+        </select>
+
+        <hr>
+
+        <h3>FINAL CONFIRMATION</h3>
+
+        <input type="checkbox" name="agree or not" id="agree or not">
+        <label for="agree">I am legally authorized to work in this country</label>
+
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+        <button type="reset">Clear Form</button>
+
+
+    </form>
 </body>
 </html>
