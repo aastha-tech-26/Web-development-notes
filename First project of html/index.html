@@ -218,15 +218,15 @@
 
          <label for="name">Full Name: </label>
          <br>
-         <input type="text" name="name" id="name" placeholder="e.g. Arjun">
+         <input type="text" name="name" id="name" placeholder="e.g. Arjun" required>
          <br><br>
          <label for="email">Email: </label>
          <br>
-         <input type="email" name="email" id="email">
+         <input type="email" name="email" id="email" required>
          <br><br>
          <label for="phone">Phone number: </label>
          <br>
-         <input type="tel" name="phonenumber" id="phonenumber">
+         <input type="tel" name="phonenumber" id="phonenumber" required>
          <br><br>
          <label for="url">LinkedIn Profile URL</label>
          <br>
@@ -237,7 +237,7 @@
 
          <label for="file">Upload Your File (PDF OR DOCX): </label>
          <br>
-        <input type="file" name="file" id="file">
+        <input type="file" name="file" id="file" required>
         <br><br>
         <label for="cover letter">Cover Letter: </label>
         <br>
@@ -245,15 +245,15 @@
         <br><br>
         <label for="experience">Years of Experience: </label>
         <br>
-        <input type="text" name="experience" id="experience">
+        <input type="text" name="experience" id="experience" required>
         <br><br>
         <label for="start date">Earliest Possible Start Date: </label>
         <br>
-        <input type="date" name="strat date" id="start date">
+        <input type="date" name="start date" id="start date" required>
         <hr>
         
         <h3>SKILLS AND AVAILABILITY</h3>
-        
+        <div>
         <label for="skills">Primary Skills (Choose one): </label>
 
         <br>
@@ -270,9 +270,9 @@
 
          <label for="frontenddev">Fullstack development</label>
         <input type="radio" name="fullstackdev" id="fullstackdev">
-
         <br><br>
-
+            </div>
+        <div>
         <label for="additional skills">Additional Skills (Select all that apply): </label>
         <br>
 
@@ -295,11 +295,11 @@
         <input type="checkbox" name="cloud" id="cloud">
         
         <br><br>
-
+            </div>
         <label for="work time">Preferred Work Time: </label>
         <br>
 
-        <select name="time" id="time">
+        <select name="time" id="time" required>
             <option value="work time">Select Your work time</option>
             <option value="full time">Full time</option>
             <option value="part time">Part time</option>
@@ -310,7 +310,7 @@
 
         <h3>FINAL CONFIRMATION</h3>
 
-        <input type="checkbox" name="agree or not" id="agree or not">
+        <input type="checkbox" name="agree or not" id="agree or not" required>
         <label for="agree">I am legally authorized to work in this country</label>
 
         <br><br>
