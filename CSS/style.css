@@ -22,3 +22,25 @@ H2{
 /* h1 , .second{
     background-color: aliceblue;
 } */
+
+/* range of rgb colour --> r = red , g = green , b = blue.
+                        r -> (0-255), g -> (0-255), b -> (0-255)
+                        this consumes 3 bytes of memory
+*/
+
+/* range of rgba colour --> r = red , g = green , b = blue , a = alpha(tells us about transparency)
+    */
+
+/* bacground color can also be marked by hsl values
+hsl --> hue, saturation, lightness
+hue --> range is 0 to 360. --> the pure color itself (0 is red, 120 is green, 240 is blue). this is the
+degree on the color wheel.
+saturation --> 0 to 100 %. --> this is the intensity of the color (0% is gray and 100% is the vivid version).
+lightness --> 0 t 100 %. --> this is the brigthness of the color (0% is black , 50% is normal and 100% is white).
+*/
+
+/* background color in hexadecimal form --> background-color : #ff0000 
+here the value distributing is :
+first two values --> red; next two values --> green; last two values --> blue.
+memory consumption is 24 bits (3 bytes).
+*/
