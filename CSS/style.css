@@ -1,10 +1,15 @@
 /* Element selectors or tag selectors */
 h1{
             background-color: rgb(126, 172, 172);
+            font-size: 50px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 500;
+            font-style: italic;
         }
 
 H2{
-            background-color: rgb(222, 150, 42);
+            background-color: rgb(157, 114, 50);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
         }
 
 /* Id base selectors */
@@ -44,3 +49,41 @@ here the value distributing is :
 first two values --> red; next two values --> green; last two values --> blue.
 memory consumption is 24 bits (3 bytes).
 */
+
+/* font in css : 
+Full form of pixel is picture element.
+Pixel cannot be converted into any form(inch, cm, m, etc.)
+Pixel has no fixed size. the size depends on the screen.
+font can be in size : px, em, rem, vw, vh, %.
+
+em means we are multiplying the parent size to get the size of our object.
+parent ke relative mei kitna hoga child ka font size.
+for example : 
+li is the child of parent ol or ul. ul { font-size = 20px  }
+ li{ font-size = 2em;  }
+ it means that li has font size = 20*2 = 40px
+
+rem means the font-size will be multiple of root element (html).
+ for example : 
+ html{ font-size: 40px } 
+ h2 { font-size: 2rem }
+ it means that h2 has font size 40*2 = 80px
+
+vw means view port width.
+ for example:
+ h2 { font-size : 2vw } 
+ it means the size of h2 will be 2% of the width of the screen's size.
+
+vh means view port height.
+ for example:
+ h2 { font-size : 2vh } 
+ it means the size of h2 will be 2% of the height of the screen's size.
+
+% means sixe relative to the size of its direct parent element.
+*/
+
+/* font family means the font (design of the font). */
+
+/* font weight means that how much is the font width (thickness). */
+
+/* font style means the style of font (how the font will appear). */
