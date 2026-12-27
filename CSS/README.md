@@ -1,4 +1,4 @@
-# 🇱🇦 Flag of Laos Using HTML & CSS
+# Flag of Laos Using HTML & CSS
 
 ## 📌 About the Project
 This is a beginner-friendly web development project where I recreated the national flag of Laos using HTML and CSS.
