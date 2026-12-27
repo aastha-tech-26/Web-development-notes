@@ -10,7 +10,7 @@ h1{
             margin: 0px;
             text-align: center;
             border-radius: 20px;
-            position: fixed;
+            /* position: fixed; */
         }
 
 H2{
@@ -118,7 +118,9 @@ ordering matters . if internal css is written first and external css is written 
 will become that marked one
 */
 
-/* Positions in css : static (by default) , relative (now we can change the position of our element),
-fixed(the position of the element is fixed now no one can change the position of element) ,
-
+/* Positions in css : static (by default) , relative (now we can change the position of our element
+, and also relative position element does not allow anyone to come in their position) ,
+fixed(the position of the element is fixed now no one can change the position of element ,
+and any element can come into the position of the fixed element) , sticky(when you apply any condition
+to the element the element become fixed after the condition reached) , absolute(
 */
