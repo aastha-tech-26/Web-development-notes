@@ -27,6 +27,13 @@ Through this project, I practiced:
 ## 🎯 Project Goal
 To strengthen my HTML and CSS fundamentals by recreating a real-world design.
 
+## 📂 Project Files
+
+I created the Flag of Laos using the following files:
+
+- 🌐 [hw.html](./hw.html) - Contains the HTML structure of the flag.
+- 🎨 [hw.css](./hw.css) - Contains the CSS styling used to design the flag.
+
 ## 👩‍💻 Author
 **Aastha**
 
