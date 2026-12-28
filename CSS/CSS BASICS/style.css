@@ -41,6 +41,48 @@ H2{
     background-color: aliceblue;
 } */
 
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 500px;
+    width: 500px;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.box{
+    background-color: red;
+}
+
+.second{
+    background-color: purple;
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.third{
+    background-color: purple;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+
+.fourth{
+    background-color: blue;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 3;
+
+}
+
+.fifth{
+    background-color: red;
+}
+
+.sixth{
+    background-color: red;
+}
 /* range of rgb colour --> r = red , g = green , b = blue.
                         r -> (0-255), g -> (0-255), b -> (0-255)
                         this consumes 3 bytes of memory
