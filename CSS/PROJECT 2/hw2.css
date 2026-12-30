@@ -7,7 +7,8 @@
 }
 
 #background1{
-background-color: #2be2ce;
+background-color: #2bc1e2;
+border-radius: 20px;
 }
 
 #heading{
@@ -35,6 +36,7 @@ text-align: center;
     align-items: center;
     margin: 25px;
     border-radius: 10px;
+    box-shadow: 10px 10px 10px 5px rgb(36 36 113);
 }
 span{
     text-align: center;
