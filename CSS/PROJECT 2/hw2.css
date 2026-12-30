@@ -11,13 +11,35 @@ background-color: #2bc1e2;
 border-radius: 20px;
 }
 
-#heading{
+.heading{
     background-color: rgb(47, 125, 198);
-    color: rgb(17, 67, 96);
     border: 1.5px solid rgb(111, 147, 165);
     border-radius: 10px;
+    width: 100%;
+    overflow: hidden;
+    height: 40px;
+    /* margin-top: 50px; */
+}
+
+.heading h1{
+    white-space: nowrap;
     text-align: center;
-    margin-top: 50px;
+     margin: 0;
+    line-height: 40px;
+    /* width: max-content; */
+    animation: moveText 12s linear infinite;
+    color: rgb(17, 67, 96);
+    
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100vw);
+    }
 }
 
 p{

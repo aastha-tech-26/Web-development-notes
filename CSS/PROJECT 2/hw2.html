@@ -9,26 +9,28 @@
 <body>
     <!-- Making a sinup page -->
      <div id="background1">
-     <h1 id="heading">MAKING A SINGUP PAGE</h1>
+        <div class="heading">
+     <h1>MAKING A SINGUP PAGE</h1>
+     </div>
      <div id="background">
      <div id="main_box">
         <p>SIGNUP</p>
         <form>
         <label for="name"></label>
-        <input type="text" name="username" id="name" placeholder="Full Name">
+        <input type="text" name="username" id="name" placeholder="Full Name" autocomplete="name">
         <div>
         <label for="email"></label>
-        <input type="email" name="email" id="mail" placeholder="Email">
+        <input type="email" name="mail" id="email" placeholder="Email" autocomplete="email">
         <button type="submit">Sign Up</button>
         </div>
         <div>
         <label for="password"></label>
-        <input type="password" name="password" id="pass" placeholder="Password">
+        <input type="password" name="password" id="password" placeholder="Password" autocomplete="new-password">
         <span> Already have an account? <a href="./login">Log In</a></span>
         </div>
         <div>
-        <label for="email"></label>
-        <input type="password" name="confirm_pass" id="confirm_pass" placeholder="Confirm Password">
+        <label for="confirm_pass"></label>
+        <input type="password" name="confirm_pass" id="confirm_pass" placeholder="Confirm Password" autocomplete="current-password">
         </div>
         </form>
      </div>
