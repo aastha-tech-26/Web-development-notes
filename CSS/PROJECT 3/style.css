@@ -17,6 +17,7 @@ body{
     background-color: beige;
     margin-top: 108px;
     border-radius: 30px;
+    box-shadow: 10px 10px 5px #ca9d61;
 }
 
 .profile-photo{
@@ -93,8 +94,14 @@ body{
     margin-top: 50px;
     text-align: center;
     margin-left: 92px;
+    cursor: pointer;
+    transition: width 2s;
 }
 
 .contact a{
     color: rgb(148, 87, 21);
+}
+
+.contact:hover{
+    width: 250px;
 }
